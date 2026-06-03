@@ -18,7 +18,7 @@ Your mission:
 restore the system.
 
 ---
-<i>It is 30 bugs in this code. See if you can find and fix everyone!</i>
+<i>It is around 20 in this code, as well as some bad placements.</i>
 
 # Important
 
